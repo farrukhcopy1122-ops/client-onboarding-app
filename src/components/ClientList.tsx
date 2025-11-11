@@ -11,8 +11,8 @@ export default function ClientList({ clients }: { clients: Client[] }) {
   return (
     <ul className="space-y-2">
       {clients.map(c => (
-        <li key={c.id} className="border p-3 rounded bg-gray-50">
-          <p className="font-semibold">{c.name}</p>
+        <li key={c.id} className="border p-3 rounded bg-gray-50 text-gray-600">
+          <p className="font-semibold text-gray-600">{c.name}</p>
           <p>{c.business_name}</p>
           <p className="text-sm text-gray-600">{c.email}</p>
         </li>
